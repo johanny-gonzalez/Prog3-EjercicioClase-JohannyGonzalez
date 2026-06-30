@@ -1,0 +1,93 @@
+.root-container {
+    -fx-background-color: #f4f6fb;
+    -fx-padding: 36px 40px;
+    -fx-min-width: 380px;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3a8c;
+}
+
+.etiqueta {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555;
+    -fx-font-weight: bold;
+}
+
+.campo {
+    -fx-pref-height: 36px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #c0c8e8;
+    -fx-border-width: 1.5;
+}
+
+.campo:focused {
+    -fx-border-color: #2d3a8c;
+}
+
+.combo {
+    -fx-pref-height: 36px;
+    -fx-font-size: 14px;
+}
+
+.btn-primario {
+    -fx-background-color: #2d3a8c;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 38px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #1b2568;
+}
+
+.btn-secundario {
+    -fx-background-color: #e0e4f0;
+    -fx-text-fill: #2d3a8c;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 38px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.resultado-box {
+    -fx-background-color: white;
+    -fx-padding: 14px 18px;
+    -fx-background-radius: 8;
+    -fx-border-color: #d0d8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.resultado-valor {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3a8c;
+}
+
+.mensaje-ayuda {
+    -fx-font-size: 12px;
+    -fx-text-fill: #888;
+}
+
+.mensaje-error {
+    -fx-text-fill: #c0392b;
+}
+
+.mensaje-ok {
+    -fx-text-fill: #27ae60;
+}
+
+.campo-grupo {
+    -fx-max-width: Infinity;
+}

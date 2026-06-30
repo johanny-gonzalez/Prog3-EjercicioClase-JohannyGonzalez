@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="cafeteria.CafeteriaController"
+      styleClass="root-container"
+      stylesheets="@cafeteria.css"
+      spacing="12" alignment="CENTER">
+
+    <Label text="Compra en Cafetería" styleClass="titulo"/>
+
+    <VBox styleClass="campo-grupo" spacing="4">
+        <Label text="Cliente" styleClass="etiqueta"/>
+        <TextField fx:id="txtCliente" promptText="Nombre del cliente" styleClass="campo"/>
+    </VBox>
+
+    <VBox styleClass="campo-grupo" spacing="4">
+        <Label text="Bebida" styleClass="etiqueta"/>
+        <ComboBox fx:id="cmbBebida" promptText="Seleccione una bebida"
+                  styleClass="combo" maxWidth="Infinity"/>
+    </VBox>
+
+    <VBox styleClass="campo-grupo" spacing="4">
+        <Label text="Cantidad" styleClass="etiqueta"/>
+        <TextField fx:id="txtCantidad" promptText="Ej: 2"
+                   onKeyPressed="#onEnterCantidad" styleClass="campo"/>
+    </VBox>
+
+    <CheckBox fx:id="chkPostre" text="Agregar postre  (+RD$75.00)" styleClass="check"/>
+
+    <HBox spacing="12" alignment="CENTER">
+        <Button text="Calcular"
+                onAction="#onCalcular"
+                onMouseEntered="#onMouseEntradaBtn"
+                onMouseExited="#onMouseSalidaBtn"
+                styleClass="btn-primario"/>
+        <Button text="Limpiar" onAction="#onLimpiar" styleClass="btn-secundario"/>
+    </HBox>
+
+    <VBox styleClass="resultado-box" spacing="6">
+        <Label text="Resumen:" styleClass="etiqueta"/>
+        <Label fx:id="lblResumen" text="" styleClass="resultado-valor" wrapText="true"/>
+        <Label fx:id="lblMensaje" text="Esperando datos de la compra..."
+               styleClass="mensaje-ayuda"/>
+    </VBox>
+
+</VBox>
